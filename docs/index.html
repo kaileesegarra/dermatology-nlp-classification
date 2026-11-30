@@ -1,0 +1,6 @@
+---
+layout: presentation
+---
+{% for post in site.posts reversed %}
+<section class="slide"><h1>{{ post.title }}</h1>{{ post.content }}</section>
+{% endfor %}
