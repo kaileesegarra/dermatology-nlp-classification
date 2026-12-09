@@ -1,0 +1,2 @@
+Model,Test Samples,Accuracy,Macro-F1
+Masked TF-IDF + Logistic Regression,596,0.7835570469798657,0.6545481541775658
